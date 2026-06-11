@@ -1,0 +1,12 @@
+.next
+.vercel
+node_modules
+server-out.log
+server-err.log
+*.log
+.env
+.env.local
+.env.*.local
+tsconfig.tsbuildinfo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,230 @@
+ ⨯ ./lib/data.ts
+Error: 
+  [31mx[0m Expected a semicolon
+     ,-[[36;1;4mC:\Users\AGUSTINUS CAHYA EKA\Desktop\AI DATABASE\spmb-jatim-stats-monitor\lib\data.ts[0m:120:1]
+ [2m120[0m |           ? `Halaman pemeringkatan SMA dan SMK berhasil diakses. Ditemukan ${tableCount} tabel HTML dengan ${rowCount} baris.`
+ [2m121[0m |           : "Halaman pemeringkatan SMA dan SMK berhasil diakses, tetapi dashboard belum menemukan tabel HTML yang dapat langsung dipakai. Jalankan npm run sync untuk mengambil ranking dari API internal SPMB."
+ [2m122[0m |     };
+ [2m123[0m |   } catch (error) {
+     : [31;1m    ^^^^^[0m
+ [2m124[0m |     return {
+ [2m125[0m |       url: sourceUrl,
+ [2m125[0m |       fetchedAt,
+     `----
+
+  [31mx[0m Return statement is not allowed here
+     ,-[[36;1;4mC:\Users\AGUSTINUS CAHYA EKA\Desktop\AI DATABASE\spmb-jatim-stats-monitor\lib\data.ts[0m:121:1]
+ [2m121[0m |               : "Halaman pemeringkatan SMA dan SMK berhasil diakses, tetapi dashboard belum menemukan tabel HTML yang dapat langsung dipakai. Jalankan npm run sync untuk mengambil ranking dari API internal SPMB."
+ [2m122[0m |         };
+ [2m123[0m |       } catch (error) {
+ [2m124[0m | [31;1m,[0m[31;1m-[0m[31;1m>[0m     return {
+ [2m125[0m | [31;1m|[0m         url: sourceUrl,
+ [2m126[0m | [31;1m|[0m         fetchedAt,
+ [2m127[0m | [31;1m|[0m         httpStatus: null,
+ [2m128[0m | [31;1m|[0m         htmlBytes: 0,
+ [2m129[0m | [31;1m|[0m         tableCount: 0,
+ [2m130[0m | [31;1m|[0m         rowCount: 0,
+ [2m131[0m | [31;1m|[0m         mode: "LIVE_FETCH_ERROR",
+ [2m132[0m | [31;1m|[0m         message: error instanceof Error ? `Gagal mengambil halaman pemeringkatan resmi: ${error.message}` : "Gagal mengambil halaman pemeringkatan resmi."
+ [2m133[0m | [31;1m`[0m[31;1m-[0m[31;1m>[0m     };
+ [2m134[0m |       }
+ [2m135[0m |     }
+ [2m135[0m |     
+     `----
+
+  [31mx[0m Expression expected
+     ,-[[36;1;4mC:\Users\AGUSTINUS CAHYA EKA\Desktop\AI DATABASE\spmb-jatim-stats-monitor\lib\data.ts[0m:132:1]
+ [2m132[0m |       message: error instanceof Error ? `Gagal mengambil halaman pemeringkatan resmi: ${error.message}` : "Gagal mengambil halaman pemeringkatan resmi."
+ [2m133[0m |     };
+ [2m134[0m |   }
+ [2m135[0m | }
+     : [31;1m^[0m
+ [2m136[0m | 
+ [2m137[0m | async function getSourceMetadata(cache: RankingsCache | null, usingFallbackForPriorityRegion = false): Promise<SourceMetadata> {
+ [2m137[0m |   if (cache && !usingFallbackForPriorityRegion) {
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./lib/data.ts
+./app/page.tsx
+ ⨯ ./lib/data.ts
+Error: 
+  [31mx[0m Expected a semicolon
+     ,-[[36;1;4mC:\Users\AGUSTINUS CAHYA EKA\Desktop\AI DATABASE\spmb-jatim-stats-monitor\lib\data.ts[0m:120:1]
+ [2m120[0m |           ? `Halaman pemeringkatan SMA dan SMK berhasil diakses. Ditemukan ${tableCount} tabel HTML dengan ${rowCount} baris.`
+ [2m121[0m |           : "Halaman pemeringkatan SMA dan SMK berhasil diakses, tetapi dashboard belum menemukan tabel HTML yang dapat langsung dipakai. Jalankan npm run sync untuk mengambil ranking dari API internal SPMB."
+ [2m122[0m |     };
+ [2m123[0m |   } catch (error) {
+     : [31;1m    ^^^^^[0m
+ [2m124[0m |     return {
+ [2m125[0m |       url: sourceUrl,
+ [2m125[0m |       fetchedAt,
+     `----
+
+  [31mx[0m Return statement is not allowed here
+     ,-[[36;1;4mC:\Users\AGUSTINUS CAHYA EKA\Desktop\AI DATABASE\spmb-jatim-stats-monitor\lib\data.ts[0m:121:1]
+ [2m121[0m |               : "Halaman pemeringkatan SMA dan SMK berhasil diakses, tetapi dashboard belum menemukan tabel HTML yang dapat langsung dipakai. Jalankan npm run sync untuk mengambil ranking dari API internal SPMB."
+ [2m122[0m |         };
+ [2m123[0m |       } catch (error) {
+ [2m124[0m | [31;1m,[0m[31;1m-[0m[31;1m>[0m     return {
+ [2m125[0m | [31;1m|[0m         url: sourceUrl,
+ [2m126[0m | [31;1m|[0m         fetchedAt,
+ [2m127[0m | [31;1m|[0m         httpStatus: null,
+ [2m128[0m | [31;1m|[0m         htmlBytes: 0,
+ [2m129[0m | [31;1m|[0m         tableCount: 0,
+ [2m130[0m | [31;1m|[0m         rowCount: 0,
+ [2m131[0m | [31;1m|[0m         mode: "LIVE_FETCH_ERROR",
+ [2m132[0m | [31;1m|[0m         message: error instanceof Error ? `Gagal mengambil halaman pemeringkatan resmi: ${error.message}` : "Gagal mengambil halaman pemeringkatan resmi."
+ [2m133[0m | [31;1m`[0m[31;1m-[0m[31;1m>[0m     };
+ [2m134[0m |       }
+ [2m135[0m |     }
+ [2m135[0m |     
+     `----
+
+  [31mx[0m Expression expected
+     ,-[[36;1;4mC:\Users\AGUSTINUS CAHYA EKA\Desktop\AI DATABASE\spmb-jatim-stats-monitor\lib\data.ts[0m:132:1]
+ [2m132[0m |       message: error instanceof Error ? `Gagal mengambil halaman pemeringkatan resmi: ${error.message}` : "Gagal mengambil halaman pemeringkatan resmi."
+ [2m133[0m |     };
+ [2m134[0m |   }
+ [2m135[0m | }
+     : [31;1m^[0m
+ [2m136[0m | 
+ [2m137[0m | async function getSourceMetadata(cache: RankingsCache | null, usingFallbackForPriorityRegion = false): Promise<SourceMetadata> {
+ [2m137[0m |   if (cache && !usingFallbackForPriorityRegion) {
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./lib/data.ts
+./app/page.tsx
+ ⨯ ./lib/data.ts
+Error: 
+  [31mx[0m Expected ';', '}' or <eof>
+     ,-[[36;1;4mC:\Users\AGUSTINUS CAHYA EKA\Desktop\AI DATABASE\spmb-jatim-stats-monitor\lib\data.ts[0m:128:1]
+ [2m128[0m |       }
+ [2m129[0m |     
+ [2m130[0m |       const live = await getLiveHtmlMetadata();
+ [2m131[0m | [31;1m,[0m[31;1m-[0m[31;1m>[0m       mode: "LIVE_FETCH_ERROR",
+ [2m132[0m | [31;1m|[0m[31;1m-[0m[31;1m>[0m       message: error instanceof Error ? `Gagal mengambil halaman pemeringkatan resmi: ${error.message}` : "Gagal mengambil halaman pemeringkatan resmi."
+     : [31;1m`[0m[31;1m---[0m[33;1m             ^[0m
+     : [31;1m`[0m[31;1m---[0m[31;1m-[0m [31;1mThis is the expression part of an expression statement[0m
+ [2m133[0m |         };
+ [2m134[0m |       }
+ [2m134[0m |     }
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./lib/data.ts
+./app/page.tsx
+ ⨯ ./lib/data.ts
+Error: 
+  [31mx[0m the name `uniqueTracks` is defined multiple times
+     ,-[[36;1;4mC:\Users\AGUSTINUS CAHYA EKA\Desktop\AI DATABASE\spmb-jatim-stats-monitor\lib\data.ts[0m:170:1]
+ [2m170[0m |     .sort((a, b) => a.name.localeCompare(b.name, "id-ID"));
+ [2m171[0m | }
+ [2m172[0m | 
+ [2m173[0m | function uniqueTracks(rows: StudentRanking[]): Track[] {
+     : [31;1m         ^^^^^^|^^^^^[0m
+     :                [31;1m`-- [31;1mprevious definition of `uniqueTracks` here[0m[0m
+ [2m174[0m |   const map = new Map<string, Track>();
+ [2m175[0m |   rows.forEach((row) => {
+ [2m176[0m |     map.set(row.trackId, {
+ [2m177[0m |       id: row.trackId,
+ [2m178[0m |       code: row.trackId.toUpperCase(),
+ [2m179[0m |       name: row.trackName
+ [2m180[0m |     });
+ [2m181[0m |   });
+ [2m182[0m |   return [...map.values()].sort((a, b) => a.name.localeCompare(b.name, "id-ID"));
+ [2m183[0m | }
+ [2m184[0m | 
+ [2m185[0m | export async function getDashboardData(filters: DashboardFilters = {}): Promise<DashboardData> {
+ [2m186[0m |   const cache = readOfficialCache();
+ [2m187[0m | 
+ [2m188[0m |   const source = await getSourceMetadata(cache);
+ [2m189[0m | 
+ [2m190[0m |   const sourceSchools = cache?.schools ?? demoSchools;
+ [2m191[0m |   const sourceRankings = cache?.rankings ?? buildDemoRankings();
+ [2m192[0m |   const schoolIds = new Set(sourceSchools.map((school) => school.id));
+ [2m193[0m |   const baseSchools = sourceSchools;
+ [2m194[0m |   const allRankings = sourceRankings.filter((row) => schoolIds.has(row.schoolId));
+ [2m195[0m |   const activeRegions = buildRegionsFromSchools(baseSchools);
+ [2m196[0m |   const activeTracks = cache ? uniqueTracks(allRankings) : demoTracks;
+ [2m197[0m |   return [...map.values()]
+ [2m198[0m |     .map((region) => ({
+ [2m199[0m |       id: region.id,
+ [2m200[0m |       name: region.name,
+ [2m201[0m |       centerLat: Number((region.lats.reduce((sum, value) => sum + value, 0) / region.lats.length).toFixed(6)),
+ [2m202[0m |       centerLng: Number((region.lngs.reduce((sum, value) => sum + value, 0) / region.lngs.length).toFixed(6))
+ [2m203[0m |     }))
+ [2m204[0m |     .sort((a, b) => a.name.localeCompare(b.name, "id-ID"));
+ [2m205[0m | }
+ [2m206[0m | 
+ [2m207[0m | function uniqueTracks(rows: StudentRanking[]): Track[] {
+     : [33;1m         ^^^^^^|^^^^^[0m
+     :                [33;1m`-- [33;1m`uniqueTracks` redefined here[0m[0m
+ [2m208[0m |   const map = new Map<string, Track>();
+ [2m209[0m |   rows.forEach((row) => {
+ [2m209[0m |     map.set(row.trackId, {
+     `----
+
+  [31mx[0m the name `getDashboardData` is defined multiple times
+     ,-[[36;1;4mC:\Users\AGUSTINUS CAHYA EKA\Desktop\AI DATABASE\spmb-jatim-stats-monitor\lib\data.ts[0m:182:1]
+ [2m182[0m |   return [...map.values()].sort((a, b) => a.name.localeCompare(b.name, "id-ID"));
+ [2m183[0m | }
+ [2m184[0m | 
+ [2m185[0m | export async function getDashboardData(filters: DashboardFilters = {}): Promise<DashboardData> {
+     : [31;1m                      ^^^^^^^^|^^^^^^^[0m
+     :                               [31;1m`-- [31;1mprevious definition of `getDashboardData` here[0m[0m
+ [2m186[0m |   const cache = readOfficialCache();
+ [2m187[0m | 
+ [2m188[0m |   const source = await getSourceMetadata(cache);
+ [2m189[0m | 
+ [2m190[0m |   const sourceSchools = cache?.schools ?? demoSchools;
+ [2m191[0m |   const sourceRankings = cache?.rankings ?? buildDemoRankings();
+ [2m192[0m |   const schoolIds = new Set(sourceSchools.map((school) => school.id));
+ [2m193[0m |   const baseSchools = sourceSchools;
+ [2m194[0m |   const allRankings = sourceRankings.filter((row) => schoolIds.has(row.schoolId));
+ [2m195[0m |   const activeRegions = buildRegionsFromSchools(baseSchools);
+ [2m196[0m |   const activeTracks = cache ? uniqueTracks(allRankings) : demoTracks;
+ [2m197[0m |   return [...map.values()]
+ [2m198[0m |     .map((region) => ({
+ [2m199[0m |       id: region.id,
+ [2m200[0m |       name: region.name,
+ [2m201[0m |       centerLat: Number((region.lats.reduce((sum, value) => sum + value, 0) / region.lats.length).toFixed(6)),
+ [2m202[0m |       centerLng: Number((region.lngs.reduce((sum, value) => sum + value, 0) / region.lngs.length).toFixed(6))
+ [2m203[0m |     }))
+ [2m204[0m |     .sort((a, b) => a.name.localeCompare(b.name, "id-ID"));
+ [2m205[0m | }
+ [2m206[0m | 
+ [2m207[0m | function uniqueTracks(rows: StudentRanking[]): Track[] {
+ [2m208[0m |   const map = new Map<string, Track>();
+ [2m209[0m |   rows.forEach((row) => {
+ [2m210[0m |     map.set(row.trackId, {
+ [2m211[0m |       id: row.trackId,
+ [2m212[0m |       code: row.trackId.toUpperCase(),
+ [2m213[0m |       name: row.trackName
+ [2m214[0m |     });
+ [2m215[0m |   });
+ [2m216[0m |   return [...map.values()].sort((a, b) => a.name.localeCompare(b.name, "id-ID"));
+ [2m217[0m | }
+ [2m218[0m | 
+ [2m219[0m | export async function getDashboardData(filters: DashboardFilters = {}): Promise<DashboardData> {
+     : [33;1m                      ^^^^^^^^|^^^^^^^[0m
+     :                               [33;1m`-- [33;1m`getDashboardData` redefined here[0m[0m
+ [2m220[0m |   const cache = readOfficialCache();
+ [2m221[0m | 
+ [2m221[0m |   const cachePrioritySchools = cache?.schools.filter((school) => isPriorityRegion(school.regionName)) ?? [];
+     `----
+
+Import trace for requested module:
+./lib/data.ts
+./app/api/dashboard/route.ts
+^C^C

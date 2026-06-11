@@ -1,0 +1,28 @@
+
+> spmb-jatim-stats-monitor@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 1889ms
+ ○ Compiling / ...
+ ✓ Compiled / in 3.9s (867 modules)
+ GET / 200 in 4592ms
+ ✓ Compiled /api/dashboard in 218ms (578 modules)
+ GET /api/dashboard? 200 in 427ms
+ GET / 200 in 510ms
+ GET /api/dashboard? 200 in 102ms
+ GET /api/dashboard? 200 in 95ms
+ GET /api/dashboard? 200 in 148ms
+ GET /api/dashboard? 200 in 107ms
+ GET /api/dashboard? 200 in 134ms
+ GET /api/dashboard? 200 in 105ms
+ GET /api/dashboard? 200 in 109ms
+ GET /api/dashboard? 200 in 92ms
+ GET /api/dashboard? 200 in 109ms
+ ○ Compiling /_error ...
+ GET / 500 in 26ms
+ GET / 500 in 9ms
+ ✓ Compiled /_not-found in 436ms (1110 modules)
